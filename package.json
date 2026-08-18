@@ -1,0 +1,27 @@
+{
+  "name": "steganoji",
+  "version": "0.1.0",
+  "description": "Compress and encode text to hide inside emoji names.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Inbestigator/steganoji.git"
+  },
+  "license": "MIT",
+  "sideEffects": false,
+  "type": "module",
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "checks": "tsc --noEmit && biome check --write",
+    "dist": "rm -fr dist && tsc",
+    "dry-publish": "bun publish --dry-run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.9",
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
+  }
+}
